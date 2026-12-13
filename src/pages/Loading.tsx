@@ -220,14 +220,14 @@ export default function Loading() {
             />
           </svg>
           <div className="absolute inset-0 flex items-center justify-center">
-            <span className="text-xl font-bold font-mono">{progress}%</span>
+            <span className="text-xl font-bold font-mono">{`${progress}%`}</span>
           </div>
         </div>
 
         {/* Text */}
         <div className="text-center space-y-2">
           <h2 className="text-xl font-medium">
-            Welcome back{userName ? `, ${userName}` : ''}.
+            {`Welcome back${userName ? `, ${userName}` : ''}.`}
           </h2>
           <p className={isProcessingCheckout ? 'text-green-400 font-medium animate-pulse' : 'text-gray-400'}>
             {loadingMessage}
